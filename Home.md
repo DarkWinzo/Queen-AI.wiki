@@ -6,6 +6,7 @@
 This Bot Is Integrated With Barinshop And Open AI Chat Gpt Module.***
 
 ## ***Commands Of Queen-AI***👸🏻️
+```
 ***.pm-chatbot ➪ With This Command You Can Enable Or Disable The Brainshop Inbox Chat Bot.***
 
 ***.group-chatbot ➪ With This Command You Can Enable Or Disable The Brainshop Group Chat Bot.***
@@ -31,3 +32,4 @@ This Bot Is Integrated With Barinshop And Open AI Chat Gpt Module.***
 ***.information ➪ This Command Can Help You With The Bot's Source Code And The Bot Project.***
 
 ***.setting-menu ➪ With This Command You Get The Main Menu Of The Bot***
+```
