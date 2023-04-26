@@ -1,7 +1,5 @@
-### Welcome To The Queen-AI Wiki!
+<div align="center">
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Ribeye&size=50&pause=1000&color=F710B1&center=true&width=910&height=100&lines=Welcome'To+Queen-AI+Wiki" alt="Typing SVG" /></a>
 
-Most Of The Answers To Frequently Asked Questions Are Given Below.
-
-Click On The Topics That You Need answer:
-### Topics
-[***How To Deploy Bot***](https://github.com)
+## ***About Queen-AI***
+***Queen-AI Is A Multi Language Supported ChatBot Created By DarkWinzo. This Bot Contains***
