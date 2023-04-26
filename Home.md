@@ -7,29 +7,29 @@ This Bot Is Integrated With Barinshop And Open AI Chat Gpt Module.***
 
 ## ***Commands Of Queen-AI***👸🏻️
 ```
-***.pm-chatbot ➪ With This Command You Can Enable Or Disable The Brainshop Inbox Chat Bot.***
+*** .pm-chatbot ➪ With This Command You Can Enable Or Disable The Brainshop Inbox Chat Bot.***
 
-***.group-chatbot ➪ With This Command You Can Enable Or Disable The Brainshop Group Chat Bot.***
+*** .group-chatbot ➪ With This Command You Can Enable Or Disable The Brainshop Group Chat Bot.***
 
-***.gpt-pm-chatbot ➪ With This Command You Can Enable Or Disable The Gpt Inbox Chat Bot.***
+*** .gpt-pm-chatbot ➪ With This Command You Can Enable Or Disable The Gpt Inbox Chat Bot.***
 
-***.gpt-group-chatbot ➪ With This Command You Can Enable Or Disable The Gpt Group Chat Bot.***
+*** .gpt-group-chatbot ➪ With This Command You Can Enable Or Disable The Gpt Group Chat Bot.***
 
-***.davinci-pm-chatbot ➪ With This Command You Can Enable Or Disable The Gpt Davinci Inbox Chat Bot.***
+*** .davinci-pm-chatbot ➪ With This Command You Can Enable Or Disable The Gpt Davinci Inbox Chat Bot.***
 
-***.davinci-group-chatbot ➪ With This Command You Can Enable Or Disable The Gpt Davinci Group Chat Bot.***
+*** .davinci-group-chatbot ➪ With This Command You Can Enable Or Disable The Gpt Davinci Group Chat Bot.***
 
-***.botmode ➪ With This Command You Can Change Queen-AI ChatBot Mode Public and Private Modes.***
+*** .botmode ➪ With This Command You Can Change Queen-AI ChatBot Mode Public and Private Modes.***
 
-***.mute-option ➪ This Command Allows You To Mute The Queen-Ai Bot Completely Or Only Mute The Bot On A Particular Chat.***
+*** .mute-option ➪ This Command Allows You To Mute The Queen-Ai Bot Completely Or Only Mute The Bot On A Particular Chat.***
 
-***.set-presence ➪ With This Command You Can Enable or Disable The Appearance Of Typing On The Bot's Responses When The Bot Is Running.***
+*** .set-presence ➪ With This Command You Can Enable or Disable The Appearance Of Typing On The Bot's Responses When The Bot Is Running.***
 
-***.set-react ➪ With This Command You Can Enable or Disable Auto-React To All Messages.***
+*** .set-react ➪ With This Command You Can Enable or Disable Auto-React To All Messages.***
 
-***.power-setting ➪ With This Command You can Restart or Disable The Bot.***
+*** .power-setting ➪ With This Command You can Restart or Disable The Bot.***
 
-***.information ➪ This Command Can Help You With The Bot's Source Code And The Bot Project.***
+*** .information ➪ This Command Can Help You With The Bot's Source Code And The Bot Project.***
 
-***.setting-menu ➪ With This Command You Get The Main Menu Of The Bot***
+*** .setting-menu ➪ With This Command You Get The Main Menu Of The Bot***
 ```
