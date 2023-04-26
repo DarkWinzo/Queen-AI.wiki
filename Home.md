@@ -20,7 +20,7 @@ This Bot Is Integrated With Barinshop And Open AI Chat Gpt Module.***
 
 ***.botmode ➪ With This Command You Can Change Queen-AI ChatBot Mode Public and Private Modes.***
 
-***mute-option ➪ This Command Allows You To Mute The Queen-Ai Bot Completely Or Only Mute The Bot On A Particular Chat.***
+***.mute-option ➪ This Command Allows You To Mute The Queen-Ai Bot Completely Or Only Mute The Bot On A Particular Chat.***
 
 ***.set-presence ➪ With This Command You Can Enable or Disable The Appearance Of Typing On The Bot's Responses When The Bot Is Running.***
 
