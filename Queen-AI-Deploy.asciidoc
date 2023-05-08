@@ -1,0 +1,22 @@
+## Queen-AI Deploy Method
+
+1 . Deploy Codespace
+
+
+2 . Deploy Heroku 
+
+
+3 . Deploy Railway
+
+
+4 . Deploy Mogenius
+
+
+5 . Deploy Replit
+
+
+6 . Deploy Termux
+
+
+7 . Deploy Kali Linux Terminal
+
