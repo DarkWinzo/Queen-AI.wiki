@@ -21,7 +21,7 @@
 
 > How to Deploy Queen-AI ?
 
-  <a href="https://github.com/DarkWinzo"><img title="Queen-AI Deploy" src="https://img.shields.io/badge/Queen%20AI%20Deploy-Touch%20Here-orange.svg?style=for-the-badge&logo=docsdotrs" /></a>
+  <a href="https://github.com/DarkWinzo/Queen-AI/wiki/Queen-AI-Commands"><img title="Queen-AI Deploy" src="https://img.shields.io/badge/Queen%20AI%20Deploy-Touch%20Here-orange.svg?style=for-the-badge&logo=docsdotrs" /></a>
    
   ```NOTE : touch 'TOUCH HERE' Button to Deploy Queen-AI.```
 
