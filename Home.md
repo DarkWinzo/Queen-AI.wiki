@@ -9,7 +9,7 @@ This Bot Is Integrated With Barinshop And Open AI Chat Gpt Module.***
 
 </div> 
 
->> .pm-chatbot ➪ 
+> .pm-chatbot ➪ <
 ```
 With This Command You Can Enable Or Disable The Brainshop Inbox Chat Bot.
 ```
