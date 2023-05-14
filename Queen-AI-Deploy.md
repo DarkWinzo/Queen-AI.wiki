@@ -17,7 +17,7 @@
 
 ## Fork Reposity  
 
-<a href=""><img title="Queen-AI Scan Qr" src="https://img.shields.io/badge/SCAN QR CODE-h?color=black&style=for-the-badge&logo=apachecassandra"></a>
+<a href=""><img title="Queen-AI Fork" src="https://img.shields.io/badge/QUEEN-AI REPO FORK-h?color=black&style=for-the-badge&logo=apachecassandra"></a>
 
 -------
 
