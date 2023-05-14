@@ -12,7 +12,8 @@
 
 > What is Queen-AI Commands ?
 
- <a href="https://github.com/DarkWinzo"><img title="Support" src="https://img.shields.io/badge/Queen%20MD%20Deploy%20instructions-Touch%20Here-orange.svg?style=for-the-badge&logo=xcode" /></a>   
-```NOTE : touch Button to look All Queen-AI Commands.```
+  <a href="https://github.com/DarkWinzo"><img title="Support" src="https://img.shields.io/badge/Queen%20AI%20Commands-Look%20Here-orange.svg?style=for-the-badge&logo=powervirtualagents" /></a>
+   
+  ```NOTE : touch 'TOUCH HERE' Button to look All Queen-AI Commands.```
 
 </div>
