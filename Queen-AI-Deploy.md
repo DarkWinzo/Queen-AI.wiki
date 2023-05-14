@@ -7,6 +7,8 @@
                                 ╰━━╮┣━━━┻━━━┻━━━┻╯ ╰━╯    ╰╯ ╰┻━━╯
                                    ╰╯
 ```
+![forks](https://img.shields.io/github/forks/DarkWinzo/Queen-AI?label=Forks&style=for-the-badge)    ![stars](https://img.shields.io/github/stars/DarkWinzo/Queen-AI?style=for-the-badge)
+
 <div align="center"><br> <img src="https://profile-counter.glitch.me/DarkWinzo-Queen-AI/count.svg" /><br>Page Viewers</div>
 
 ## Scan Qr Code 
