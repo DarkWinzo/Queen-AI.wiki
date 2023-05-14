@@ -8,11 +8,12 @@
 
 ## Queen-AI Deploy Method
 
-1 . Deploy Codespace
+Deploy Codespace
 
 
 2 . Deploy Heroku 
 
+<a href="https://heroku.com/deploy?template=https://github.com/DarkWinzo/Queen-AI/"><img title="Queen-AI Deploy Heroku" src="https://img.shields.io/badge/DEPLOY-h?color=black&style=for-the-badge&logo=heroku"></a>
 
 3 . Deploy Railway
 
