@@ -8,26 +8,26 @@
        ╰╯
 ```
 
-# Queen-AI Deploy Method
+## Queen-AI Deploy Method
 
-## Deploy Codespace
+### Deploy Codespace
 
 
-## Deploy Heroku 
+### Deploy Heroku 
 
 <a href="https://heroku.com/deploy?template=https://github.com/DarkWinzo/Queen-AI/"><img title="Queen-AI Deploy Heroku" src="https://img.shields.io/badge/DEPLOY-h?color=black&style=for-the-badge&logo=heroku"></a>
 
-## Deploy Railway
+### Deploy Railway
 
 
-## Deploy Mogenius
+### Deploy Mogenius
 
 
-## Deploy Replit
+### Deploy Replit
 
 
-## Deploy Termux
+### Deploy Termux
 
 
-## Deploy Kali Linux Terminal
+### Deploy Kali Linux Terminal
 
