@@ -7,6 +7,7 @@
                                 ╰━━╮┣━━━┻━━━┻━━━┻╯ ╰━╯    ╰╯ ╰┻━━╯
                                    ╰╯
 ```
+<div align="center"><br> <img src="https://profile-counter.glitch.me/DarkWinzo-Queen-AI/count.svg" /><br>Page Viewers</div>
 
 ## Queen-AI Deploy Method
 
