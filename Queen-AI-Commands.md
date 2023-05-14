@@ -2,9 +2,15 @@
 
 </div> 
 
+> .setting-menu ➪ 
+```
+This Command You Get The Main Menu Of The Bot
+```
+```Note : Only Can Use Bot Owner```
+
 > .pm-chatbot ➪ 
 ```
-With This Command You Can Enable Or Disable The Brainshop Inbox Chat Bot.
+This Command You Can Enable Or Disable The Brainshop Inbox Chat Bot.
 ```
 
 > .group-chatbot ➪ 
@@ -66,9 +72,4 @@ This Command You can Restart or Disable The Bot.
 > .information ➪ 
 ```
 This Command Can Help You With The Bot's Source Code And The Bot Project.
-```
-
-> .setting-menu ➪ 
-```
-This Command You Get The Main Menu Of The Bot
 ```
