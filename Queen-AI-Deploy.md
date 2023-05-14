@@ -9,12 +9,15 @@
 ```
 <div align="center"><br> <img src="https://profile-counter.glitch.me/DarkWinzo-Queen-AI/count.svg" /><br>Page Viewers</div>
 
-## Scan Qr Code and reward session Id
+## Scan Qr Code 
+
+<a href="https://queen-ai-qr.vercel.app/"><img title="Queen-AI Scan Qr" src="https://img.shields.io/badge/SCAN QR CODE-h?color=black&style=for-the-badge&logo=apachecassandra"></a>
 
 -------
 
 ## Fork Reposity  
 
+<a href=""><img title="Queen-AI Scan Qr" src="https://img.shields.io/badge/SCAN QR CODE-h?color=black&style=for-the-badge&logo=apachecassandra"></a>
 
 -------
 
