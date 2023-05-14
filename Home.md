@@ -13,7 +13,7 @@
 
 > What is Queen-AI Commands ?
 
-  <a href="https://github.com/DarkWinzo"><img title="Queen-AI Commands" src="https://img.shields.io/badge/Queen%20AI%20Commands-Look%20Here-orange.svg?style=for-the-badge&logo=powervirtualagents" /></a>
+  <a href="https://github.com/DarkWinzo/Queen-AI/wiki/Queen-AI-Commands"><img title="Queen-AI Commands" src="https://img.shields.io/badge/Queen%20AI%20Commands-Look%20Here-orange.svg?style=for-the-badge&logo=powervirtualagents" /></a>
    
   ```NOTE : touch 'LOOK HERE' Button to look All Queen-AI Commands.```
 
