@@ -24,7 +24,7 @@
 
 ### Deploy Codespace
 
-<a href=""><img title="Queen-AI Deploy Heroku" src="https://img.shields.io/badge/DEPLOY HEROKU-h?color=black&style=for-the-badge&logo=visualstudiocode"></a>
+<a href=""><img title="Queen-AI Deploy CodeSpace" src="https://img.shields.io/badge/DEPLOY CODESPACE-h?color=black&style=for-the-badge&logo=visualstudiocode"></a>
 
 ---
 ### Deploy Heroku 
@@ -34,7 +34,7 @@
 ---
 ### Deploy Railway
 
-<a href=""><img title="Queen-AI Deploy Heroku" src="https://img.shields.io/badge/DEPLOY HEROKU-h?color=black&style=for-the-badge&logo=Railway"></a>
+<a href=""><img title="Queen-AI Deploy Railway" src="https://img.shields.io/badge/DEPLOY RAILWAY-h?color=black&style=for-the-badge&logo=Railway"></a>
 
 
 ---
@@ -44,7 +44,7 @@
 ---
 ### Deploy Replit
 
-<a href=""><img title="Queen-AI Deploy Heroku" src="https://img.shields.io/badge/DEPLOY HEROKU-h?color=black&style=for-the-badge&logo=Replit"></a>
+<a href=""><img title="Queen-AI Deploy Replit" src="https://img.shields.io/badge/DEPLOY REPLIT-h?color=black&style=for-the-badge&logo=Replit"></a>
 
 ---
 ### Deploy Termux
