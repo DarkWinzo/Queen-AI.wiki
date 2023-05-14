@@ -11,21 +11,23 @@
 Deploy Codespace
 
 
-2 . Deploy Heroku 
-
-<a href="https://heroku.com/deploy?template=https://github.com/DarkWinzo/Queen-AI/"><img title="Queen-AI Deploy Heroku" src="https://img.shields.io/badge/DEPLOY-h?color=black&style=for-the-badge&logo=heroku"></a>
-
-3 . Deploy Railway
+Deploy Heroku 
 
 
-4 . Deploy Mogenius
+  <a href="https://heroku.com/deploy?template=https://github.com/DarkWinzo/Queen-AI/"><img title="Queen-AI Deploy Heroku" src="https://img.shields.io/badge/DEPLOY-h?color=black&style=for-the-badge&logo=heroku"></a>
 
 
-5 . Deploy Replit
+Deploy Railway
 
 
-6 . Deploy Termux
+Deploy Mogenius
 
 
-7 . Deploy Kali Linux Terminal
+Deploy Replit
+
+
+Deploy Termux
+
+
+Deploy Kali Linux Terminal
 
