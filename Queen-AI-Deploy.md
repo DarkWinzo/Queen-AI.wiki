@@ -40,4 +40,21 @@
 ---
 ### Deploy Kali Linux Terminal
 
+> First Update Your Packages & Install npm For Your Linux Terminal
+```
+apt update && apt upgrade
+sudo apt install npm
+```
+> After Install Queen-AI File and install npm package from it..
+```
+git clone https://github.com/DarkWinzo/Queen-AI.git
+cd Queen-AI
+npm install
+```
+> Run Queen-AI 
+```
+npm start
+or
+node start.js
+```
 ---
