@@ -5,9 +5,10 @@
 ***Queen-AI Is A Multi Language Supported ArtiFicial Intaligent(AI) ChatBot Created By DarkWinzo.
 This Bot Is Integrated With Barinshop And Open AI Chat Gpt Module.***
 
-## ***Commands Of Queen-AI***👸🏻
+## Queen-AI Commands
 
- 
+</div> 
+
 >.pm-chatbot ➪ 
 ```
 With This Command You Can Enable Or Disable The Brainshop Inbox Chat Bot.
