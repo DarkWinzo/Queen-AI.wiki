@@ -13,7 +13,7 @@
 
 -------
 
-## Fork Reposity  ![GitHub forks](https://img.shields.io/github/forks/DarkWinzo/Queen-AI?color=red&label=Queen-AI%20Total%20forks&style=for-the-badge)
+## Fork Reposity  
 
 
 -------
