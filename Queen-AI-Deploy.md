@@ -33,6 +33,8 @@
 ---
 ### Deploy Railway
 
+<a href=""><img title="Queen-AI Deploy Heroku" src="https://img.shields.io/badge/DEPLOY HEROKU-h?color=black&style=for-the-badge&logo=Railway"></a>
+
 
 ---
 ### Deploy Mogenius
