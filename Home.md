@@ -9,6 +9,10 @@
 
 ```  Queen-AI Is A Multi Language Supported Artificial Intaligent(AI) ChatBot.This Bot Is Integrated With Brainshop And Open AI Chat Gpt and Davinci Module.```
 
+
 > What is Queen-AI Commands ?
+
+ <a href="https://github.com/DarkWinzo"><img title="Support" src="https://img.shields.io/badge/Queen%20MD%20Deploy%20instructions-Touch%20Here-orange.svg?style=for-the-badge&logo=xcode" /></a>   
+```NOTE : touch Button to look All Queen-AI Commands.```
 
 </div>
