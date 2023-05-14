@@ -40,6 +40,7 @@
 ---
 ### Deploy Mogenius
 
+<a href=""><img title="Queen-AI Deploy Mogenius" src="https://img.shields.io/badge/DEPLOY MOGENIUS-h?color=black&style=for-the-badge&logo=genius"></a>
 
 ---
 ### Deploy Replit
@@ -49,7 +50,35 @@
 ---
 ### Deploy Termux
 
+> First Update Your Packages & Install npm For Your Termux App
+```
+pkg update && pkg update
+pkg install git
+pkg install curl
+pkg install yarn
+pkg install yarn
+pkg install nodejs-lts 
+  or
+npm
+```
+> After Install Queen-AI File.
+```
+git clone https://github.com/DarkWinzo/Queen-AI.git
+```
+> Get File permission to termux app
+```
+termux-setup-storage
+```
+> Install npm package from it.
+```
+cd Queen-AI
+npm install
+```
+> Run Queen-AI 
+```
+npm start
 
+```
 ---
 ### Deploy Kali Linux Terminal
 
