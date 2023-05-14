@@ -9,7 +9,8 @@
 ```
 
 ## Queen-AI Deploy Method
-===
+
+-------
 
 ### Deploy Codespace
 
@@ -38,3 +39,4 @@
 ---
 ### Deploy Kali Linux Terminal
 
+---
