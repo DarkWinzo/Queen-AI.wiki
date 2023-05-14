@@ -24,6 +24,7 @@
 
 ### Deploy Codespace
 
+<a href=""><img title="Queen-AI Deploy Heroku" src="https://img.shields.io/badge/DEPLOY HEROKU-h?color=black&style=for-the-badge&logo=visualstudiocode"></a>
 
 ---
 ### Deploy Heroku 
@@ -43,6 +44,7 @@
 ---
 ### Deploy Replit
 
+<a href=""><img title="Queen-AI Deploy Heroku" src="https://img.shields.io/badge/DEPLOY HEROKU-h?color=black&style=for-the-badge&logo=Replit"></a>
 
 ---
 ### Deploy Termux
