@@ -7,7 +7,7 @@
                                 ╰━━╮┣━━━┻━━━┻━━━┻╯ ╰━╯    ╰╯ ╰┻━━╯
                                    ╰╯
 ```
-![forks](https://img.shields.io/github/forks/DarkWinzo/Queen-AI?label=Forks&style=for-the-badge&logo=stackshare)    ![stars](https://img.shields.io/github/stars/DarkWinzo/Queen-AI?color=white&style=for-the-badge&logo=apachespark)
+![forks](https://img.shields.io/github/forks/DarkWinzo/Queen-AI?color=white&label=Forks&style=for-the-badge&logo=stackshare)    ![stars](https://img.shields.io/github/stars/DarkWinzo/Queen-AI?color=white&style=for-the-badge&logo=apachespark)
 
 <div align="center"><br> <img src="https://profile-counter.glitch.me/DarkWinzo-Queen-AI/count.svg" /><br>Page Viewers</div>
 
