@@ -9,6 +9,15 @@
 ```
 <div align="center"><br> <img src="https://profile-counter.glitch.me/DarkWinzo-Queen-AI/count.svg" /><br>Page Viewers</div>
 
+## Scan Qr Code and reward session Id
+
+-------
+
+## Fork Reposity
+
+![GitHub forks](https://img.shields.io/github/forks/DarkWinzo/Queen-AI?color=red&label=Queen-AI%20Total%20forks&style=for-the-badge)
+-------
+
 ## Queen-AI Deploy Method
 
 -------
