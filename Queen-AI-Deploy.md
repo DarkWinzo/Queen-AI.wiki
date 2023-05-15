@@ -63,7 +63,7 @@ pkg install curl
 pkg install yarn
 pkg install yarn
 pkg install nodejs-lts 
-  or
+or
 npm
 ```
 > After Install Queen-AI File.
