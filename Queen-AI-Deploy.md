@@ -13,7 +13,7 @@
 
 ## Scan Qr Code 
 
-<a href="https://queen-ai-qr.vercel.app/"><img title="Queen-AI Scan Qr" src="https://img.shields.io/badge/SCAN QR CODE-h?color=black&style=for-the-badge&logo=msi"></a>
+<a href="https://queen-qr-code.darkwinzo.repl.co/"><img title="Queen-AI Scan Qr" src="https://img.shields.io/badge/SCAN QR CODE-h?color=black&style=for-the-badge&logo=msi"></a>
 
 -------
 
