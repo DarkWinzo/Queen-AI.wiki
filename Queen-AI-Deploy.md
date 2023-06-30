@@ -54,6 +54,11 @@
 <a href=""><img title="Queen-AI Deploy Coolify" src="https://img.shields.io/badge/DEPLOY COOLIFY-h?color=black&style=for-the-badge&logo=coolify"></a>
 
 ---
+### Deploy Koyeb
+
+<a href=""><img title="Queen-AI Deploy Koyeb" src="https://img.shields.io/badge/DEPLOY KOYEB-h?color=black&style=for-the-badge&logo=koyeb"></a>
+
+---
 ### Deploy Replit
 
 <a href=""><img title="Queen-AI Deploy Replit" src="https://img.shields.io/badge/DEPLOY REPLIT-h?color=black&style=for-the-badge&logo=Replit"></a>
