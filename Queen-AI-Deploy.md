@@ -30,7 +30,7 @@
 
 ### Deploy Codespace
 
-<a href=""><img title="Queen-AI Deploy CodeSpace" src="https://img.shields.io/badge/DEPLOY CODESPACE-h?color=black&style=for-the-badge&logo=visualstudiocode"></a>
+<a href="https://github.com/codespaces/new"><img title="Queen-AI Deploy CodeSpace" src="https://img.shields.io/badge/DEPLOY CODESPACE-h?color=black&style=for-the-badge&logo=visualstudiocode"></a>
 
 ---
 ### Deploy Heroku 
@@ -40,28 +40,28 @@
 ---
 ### Deploy Railway
 
-<a href=""><img title="Queen-AI Deploy Railway" src="https://img.shields.io/badge/DEPLOY RAILWAY-h?color=black&style=for-the-badge&logo=Railway"></a>
+<a href="https://railway.app/new"><img title="Queen-AI Deploy Railway" src="https://img.shields.io/badge/DEPLOY RAILWAY-h?color=black&style=for-the-badge&logo=Railway"></a>
 
 
 ---
 ### Deploy Mogenius
 
-<a href=""><img title="Queen-AI Deploy Mogenius" src="https://img.shields.io/badge/DEPLOY MOGENIUS-h?color=black&style=for-the-badge&logo=genius"></a>
+<a href="https://studio.mogenius.com/studio/cloud-space/cloud-space-overview"><img title="Queen-AI Deploy Mogenius" src="https://img.shields.io/badge/DEPLOY MOGENIUS-h?color=black&style=for-the-badge&logo=genius"></a>
 
 ---
 ### Deploy Coolify
 
-<a href=""><img title="Queen-AI Deploy Coolify" src="https://img.shields.io/badge/DEPLOY COOLIFY-h?color=black&style=for-the-badge&logo=coolify"></a>
+<a href="https://coolify.io/"><img title="Queen-AI Deploy Coolify" src="https://img.shields.io/badge/DEPLOY COOLIFY-h?color=black&style=for-the-badge&logo=coolify"></a>
 
 ---
 ### Deploy Koyeb
 
-<a href=""><img title="Queen-AI Deploy Koyeb" src="https://img.shields.io/badge/DEPLOY KOYEB-h?color=black&style=for-the-badge&logo=koyeb"></a>
+<a href="https://app.koyeb.com"><img title="Queen-AI Deploy Koyeb" src="https://img.shields.io/badge/DEPLOY KOYEB-h?color=black&style=for-the-badge&logo=koyeb"></a>
 
 ---
 ### Deploy Replit
 
-<a href=""><img title="Queen-AI Deploy Replit" src="https://img.shields.io/badge/DEPLOY REPLIT-h?color=black&style=for-the-badge&logo=Replit"></a>
+<a href="https://replit.com/github/DarkWinzo/Queen-AI"><img title="Queen-AI Deploy Replit" src="https://img.shields.io/badge/DEPLOY REPLIT-h?color=black&style=for-the-badge&logo=Replit"></a>
 
 ---
 ### Deploy Termux
