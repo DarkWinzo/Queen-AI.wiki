@@ -11,11 +11,6 @@
 
 <div align="center"><br> <img src="https://profile-counter.glitch.me/DarkWinzo-Queen-AI/count.svg" /><br>Page Viewers</div>
 
-## Scan Qr Code 
-
-<a href="https://queen-ai.darkwinzo.repl.co/"><img title="Queen-AI Scan Qr" src="https://img.shields.io/badge/SCAN QR CODE-h?color=black&style=for-the-badge&logo=msi"></a>
-
-```Qr is Not Work?? Please Refresh...Qr link```
 -------
 
 ## Fork Reposity  
